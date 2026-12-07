@@ -1,5 +1,5 @@
 {
- "at": "2026-11-05T13:29:14Z",
+ "at": "2026-12-07T17:32:53Z",
  "pools": [
   {
    "token": "virtual-protocol",
@@ -30,6 +30,21 @@
    "swaps": null,
    "topic": "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
    "enrolledAt": "2026-11-05T13:29:14Z"
+  },
+  {
+   "token": "euro-coin",
+   "series": "onchain.0x7279c08a36333e12c3fc81747963264c100d66fb",
+   "chain": "base",
+   "pool": "0x7279c08a36333e12c3fc81747963264c100d66fb",
+   "base": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+   "decimals": 6,
+   "quote": "USDC",
+   "dex": "Uniswap v3 0.05%",
+   "fee": 0.0005,
+   "liq": 62062,
+   "swaps": null,
+   "topic": "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+   "enrolledAt": "2026-12-07T17:32:53Z"
   }
  ]
 }
