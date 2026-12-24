@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T17:32:53Z",
+ "at": "2026-12-24T12:47:55Z",
  "pools": [
   {
    "token": "virtual-protocol",
@@ -45,6 +45,21 @@
    "swaps": null,
    "topic": "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
    "enrolledAt": "2026-12-07T17:32:53Z"
+  },
+  {
+   "token": "diem",
+   "series": "onchain.0xbc3231036ee1eca03e5f67fecedc640d21610823",
+   "chain": "base",
+   "pool": "0xbc3231036ee1eca03e5f67fecedc640d21610823",
+   "base": "0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
+   "decimals": 18,
+   "quote": "USDC",
+   "dex": "Aerodrome CL100",
+   "fee": 0.0005,
+   "liq": 68327,
+   "swaps": null,
+   "topic": "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+   "enrolledAt": "2026-12-24T12:47:55Z"
   }
  ]
 }
