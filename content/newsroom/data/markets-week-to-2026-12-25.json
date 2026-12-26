@@ -1,0 +1,95 @@
+{
+ "chart": {
+  "title": "Markets in the week to 25 December 2026",
+  "sub": "Each week's move against that market's usual weekly move (z score)",
+  "foot": "Source: Parity Terminal export, FRED (Cboe), FRED (Federal Reserve H.15), FRED (Federal Reserve), FRED (Federal Reserve H.10), FRED (US Energy Informati",
+  "source": "Parity Terminal export",
+  "rows": [
+   [
+    "VIX",
+    -2.105,
+    "-8.09 index"
+   ],
+   [
+    "UST2Y",
+    1.483,
+    "+18 bp"
+   ],
+   [
+    "UST10Y",
+    1.559,
+    "+18 bp"
+   ],
+   [
+    "UST30Y",
+    1.647,
+    "+17 bp"
+   ],
+   [
+    "TBILL",
+    1.329,
+    "+6 bp"
+   ],
+   [
+    "USDBROAD",
+    0.947,
+    "+0.58%"
+   ],
+   [
+    "AUD",
+    -0.7164,
+    "-0.81%"
+   ],
+   [
+    "CAD",
+    -0.5432,
+    "-0.37%"
+   ],
+   [
+    "CHF",
+    -0.7248,
+    "-0.77%"
+   ],
+   [
+    "EUR",
+    -1.002,
+    "-0.90%"
+   ],
+   [
+    "GBP",
+    -1.161,
+    "-1.01%"
+   ],
+   [
+    "JPY",
+    -0.1617,
+    "-0.21%"
+   ],
+   [
+    "WTI",
+    1.836,
+    "+11.46%"
+   ],
+   [
+    "BRENT",
+    1.738,
+    "+11.66%"
+   ],
+   [
+    "GAS",
+    -0.2218,
+    "-17.93%"
+   ],
+   [
+    "ADA",
+    0.1969,
+    "+1.72%"
+   ],
+   [
+    "AVAX",
+    -0.03647,
+    "-0.32%"
+   ]
+  ]
+ }
+}
