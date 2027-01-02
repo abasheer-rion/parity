@@ -1,0 +1,95 @@
+{
+ "chart": {
+  "title": "Markets in the week to 1 January 2027",
+  "sub": "Each week's move against that market's usual weekly move (z score)",
+  "foot": "Source: Parity Terminal export, FRED (Cboe), FRED (Federal Reserve H.15), FRED (Federal Reserve), FRED (Federal Reserve H.10), FRED (US Energy Informati",
+  "source": "Parity Terminal export",
+  "rows": [
+   [
+    "VIX",
+    0.2962,
+    "+1.14 index"
+   ],
+   [
+    "UST2Y",
+    -0.2486,
+    "-3 bp"
+   ],
+   [
+    "UST10Y",
+    0.2613,
+    "+3 bp"
+   ],
+   [
+    "UST30Y",
+    0.4885,
+    "+5 bp"
+   ],
+   [
+    "TBILL",
+    -0.4444,
+    "-2 bp"
+   ],
+   [
+    "USDBROAD",
+    -0.5344,
+    "-0.32%"
+   ],
+   [
+    "AUD",
+    1.247,
+    "+1.41%"
+   ],
+   [
+    "CAD",
+    1.153,
+    "+0.78%"
+   ],
+   [
+    "CHF",
+    0.7255,
+    "+0.77%"
+   ],
+   [
+    "EUR",
+    -0.02084,
+    "-0.02%"
+   ],
+   [
+    "GBP",
+    0.215,
+    "+0.19%"
+   ],
+   [
+    "JPY",
+    -0.09057,
+    "-0.12%"
+   ],
+   [
+    "WTI",
+    -1.062,
+    "-6.63%"
+   ],
+   [
+    "BRENT",
+    -0.7941,
+    "-5.33%"
+   ],
+   [
+    "GAS",
+    -0.03664,
+    "-2.96%"
+   ],
+   [
+    "ADA",
+    -0.7891,
+    "-6.92%"
+   ],
+   [
+    "AVAX",
+    -1.144,
+    "-9.85%"
+   ]
+  ]
+ }
+}
